@@ -1,0 +1,23 @@
+{
+  "git": [
+    {"title": "Getting Started", "path": "/pages/git/_1-dasar/README.md"},
+    {"title": "Repository", "path": "/pages/git/_2-repository/README.md"},
+    {"title": "Branching", "path": "/pages/git/_3-branching/README.md"}
+  ],
+  "go": [
+    {"title": "Getting Started", "path": "/pages/go/_1-dasar/README.md"},
+    {"title": "Data Structures", "path": "/pages/go/_2-struktur-data/README.md"}
+  ],
+  "js": [
+    {"title": "Introduction", "path": "/pages/js/_1/README.md"},
+    {"title": "Variables", "path": "/pages/js/_2/README.md"}
+  ],
+  "python": [
+    {"title": "Introduction", "path": "/pages/python/_1/README.md"},
+    {"title": "Lexical Structure", "path": "/pages/python/_2/README.md"}
+  ],
+  "typescript": [
+    {"title": "Getting Started", "path": "/pages/typescript/_1/README.md"},
+    {"title": "Basic Types", "path": "/pages/typescript/_2/README.md"}
+  ]
+}

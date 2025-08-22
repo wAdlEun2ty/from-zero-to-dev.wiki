@@ -1,0 +1,9 @@
+{
+  "title": "Programming Documentation",
+  "description": "Documentation for Git, Go, JavaScript, Python and TypeScript",
+  "languages": ["git", "go", "js", "python", "typescript"],
+  "sidebar": {
+    "autoGenerate": true,
+    "format": "json"
+  }
+}
